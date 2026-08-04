@@ -1,5 +1,5 @@
 -Descripción del proyecto: Proyecto diseñado siguiendo principios de accesibilidad web. 
--Tecnologías utilizadas: Typescript. 
+-Tecnologías utilizadas: HTML, CSS. 
 -Instrucciones de instalación y uso: Instalar VS para su edición. 
 -Ejemplos de uso: Proyecto de HTML para un desarrollador jr. 
 -Capturas de pantalla (si es aplicable): no aplicable. 
